@@ -26,11 +26,11 @@ There are a lot of different open source projects being used here.
 
 project | URI | where used
 --- | --- | ---
-Akka | http://akka.io/ | used in both perf3 and perf4
+Akka | http://akka.io/ | used in both client/perf3 and client/perf4
 Cassandra | http://cassandra.apache.org/ | server/feed* and kong
 Clojure | https://clojure.org/ | server/feed
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
-Elastic Search | https://www.elastic.co/ server/feed* and client/perf*
+Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Guice | https://github.com/google/guice | server/feed3
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
