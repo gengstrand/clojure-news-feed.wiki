@@ -1,6 +1,6 @@
 Welcome to the clojure-news-feed wiki!
 
-This is an educational project where I explored how effective modern open source technology (components and programming languages) was in making scalable, heterogeneous data-source micro-services.
+This is an educational project where I explore how effective various modern open source technologies (components and programming languages) are in making scalable, heterogeneous data-source micro-services.
 
 I blogged about the Clojure implementation.
 
@@ -13,3 +13,37 @@ http://glennengstrand.info/software/architecture/oss/scala
 I blogged about the performance differences.
 
 http://glennengstrand.info/software/performance/scala/clojure
+
+I blogged about how this micro-service performs when running with MySql, with PostGreSql, and with Docker.
+
+http://glennengstrand.info/software/performance/mysql/postgres/docker
+
+I returned back to Java and blogged about how the DropWizard version compared to the Clojure version of the news feed.
+
+http://glennengstrand.info/software/performance/clojure/dropwizard
+
+There are a lot of different open source projects being used here.
+
+project | URI | where used
+--- | --- | ---
+Akka | http://akka.io/ | used in both perf3 and perf4
+Cassandra | http://cassandra.apache.org/ | server/feed* and kong
+Clojure | https://clojure.org/ | server/feed
+DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
+Elastic Search | https://www.elastic.co/ server/feed* and client/perf*
+Finatra | http://twitter.github.io/finatra/ | server/feed2
+Guice | https://github.com/google/guice | server/feed3
+Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
+JDBI | http://jdbi.org/ | server/feed3
+Jersey | https://jersey.java.net/ | server/feed3
+Jetty | http://www.eclipse.org/jetty/ | server/feed1 and server/feed3
+Kafka | https://kafka.apache.org/ | server/feed*, client/perf, client/perf2, and client/perf3
+Kong | https://getkong.org/ | client/perf4
+Memcached | https://memcached.org/ | server/feed*
+MySql | https://www.mysql.com/ | server/feed*
+PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
+Redis | https://redis.io/ | server/feed*
+Ring | https://github.com/ring|clojure | server/feed
+Scala | https://www.scala|lang.org/ | server/feed2, client/perf2, and client/perf3
+Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
+Vert.x | http://vertx.io/ | client/perf4
