@@ -36,7 +36,7 @@ Guice | https://github.com/google/guice | server/feed3
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
 JDBI | http://jdbi.org/ | server/feed3
 Jersey | https://jersey.java.net/ | server/feed3
-Jetty | http://www.eclipse.org/jetty/ | server/feed1 and server/feed3
+Jetty | http://www.eclipse.org/jetty/ | server/feed and server/feed3
 Kafka | https://kafka.apache.org/ | server/feed*, client/perf, client/perf2, and client/perf3
 Kong | https://getkong.org/ | client/perf4
 Memcached | https://memcached.org/ | server/feed*
