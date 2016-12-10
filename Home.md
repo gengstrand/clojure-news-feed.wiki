@@ -28,11 +28,12 @@ project | URI | where used
 --- | --- | ---
 Akka | http://akka.io/ | used in both client/perf3 and client/perf4
 Cassandra | http://cassandra.apache.org/ | server/feed* and kong
-Clojure | https://clojure.org/ | server/feed
+Clojure | https://clojure.org/ | server/feed and client/load
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Guice | https://github.com/google/guice | server/feed3
+Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
 JDBI | http://jdbi.org/ | server/feed3
 Jersey | https://jersey.java.net/ | server/feed3
@@ -40,10 +41,12 @@ Jetty | http://www.eclipse.org/jetty/ | server/feed and server/feed3
 Kafka | https://kafka.apache.org/ | server/feed*, client/perf, client/perf2, and client/perf3
 Kong | https://getkong.org/ | client/perf4
 Memcached | https://memcached.org/ | server/feed*
+Mondrian | http://community.pentaho.com/projects/mondrian/ | client/etl
 MySql | https://www.mysql.com/ | server/feed*
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring|clojure | server/feed
 Scala | https://www.scala|lang.org/ | server/feed2, client/perf2, and client/perf3
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
+Swagger | http://swagger.io/ | server/feed3
 Vert.x | http://vertx.io/ | client/perf4
