@@ -58,5 +58,5 @@ Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring|clojure | server/feed
 Scala | https://www.scala/lang.org/ | server/feed2, client/perf2, and client/perf3
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
-Swagger | http://swagger.io/ | server/feed3
+Swagger | http://swagger.io/ | server/feed3 and server/feed4
 Vert.x | http://vertx.io/ | client/perf4
