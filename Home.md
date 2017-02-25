@@ -1,4 +1,4 @@
-Welcome to the clojure-news-feed wiki!
+Welcome to the news feed micro-services wiki!
 
 This is an educational project where I explore how effective various modern open source technologies (components and programming languages) are in making scalable, heterogeneous data-source micro-services.
 
@@ -22,6 +22,14 @@ I returned back to Java and blogged about how the DropWizard version compared to
 
 http://glennengstrand.info/software/performance/clojure/dropwizard
 
+For something completely different, I blogged about a news feed micro-service implementation in Node.js and how it compared with the DropWizard version.
+
+http://glennengstrand.info/software/performance/nodejs/dropwizard
+
+I documented my research into how this micro-service performed when integrated with ElasticSearch and with Solr for keyword based search.
+
+http://glennengstrand.info/software/performance/elasticsearch/solr
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
@@ -29,6 +37,7 @@ project | URI | where used
 Akka | http://akka.io/ | used in both client/perf3 and client/perf4
 Cassandra | http://cassandra.apache.org/ | server/feed* and kong
 Clojure | https://clojure.org/ | server/feed and client/load
+Docker | https://www.docker.com/ | server/feed*
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
@@ -43,6 +52,7 @@ Kong | https://getkong.org/ | client/perf4
 Memcached | https://memcached.org/ | server/feed*
 Mondrian | http://community.pentaho.com/projects/mondrian/ | client/etl
 MySql | https://www.mysql.com/ | server/feed*
+Node.js | https://nodejs.org/en/ | server/feed4
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring|clojure | server/feed
