@@ -30,6 +30,10 @@ I documented my research into how this micro-service performed when integrated w
 
 http://glennengstrand.info/software/performance/elasticsearch/solr
 
+I stood up the DropWizard version of the service and ran the load test on Amazon Web Services, Google Compute Engine, and Windows Azure and blogged about what I learned.
+
+http://glennengstrand.info/cloud/performance/aws/gce/az
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
@@ -41,6 +45,7 @@ Docker | https://www.docker.com/ | server/feed*
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
+Flask | http://flask.pocoo.org/ | server/feed4
 Guice | https://github.com/google/guice | server/feed3
 Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
@@ -49,11 +54,13 @@ Jersey | https://jersey.java.net/ | server/feed3
 Jetty | http://www.eclipse.org/jetty/ | server/feed and server/feed3
 Kafka | https://kafka.apache.org/ | server/feed*, client/perf, client/perf2, and client/perf3
 Kong | https://getkong.org/ | client/perf4
+Kubernetes | https://kubernetes.io | server/k8s
 Memcached | https://memcached.org/ | server/feed*
 Mondrian | http://community.pentaho.com/projects/mondrian/ | client/etl
 MySql | https://www.mysql.com/ | server/feed*
 Node.js | https://nodejs.org/en/ | server/feed4
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
+Python | https://www.python.org/ | server/feed4 and server/aws
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring|clojure | server/feed
 Scala | https://www.scala/lang.org/ | server/feed2, client/perf2, and client/perf3
