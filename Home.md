@@ -39,6 +39,7 @@ There are a lot of different open source projects being used here.
 project | URI | where used
 --- | --- | ---
 Akka | http://akka.io/ | used in both client/perf3 and client/perf4
+Cascalog | http://cascalog.org/ | client/perf
 Cassandra | http://cassandra.apache.org/ | server/feed* and kong
 Clojure | https://clojure.org/ | server/feed and client/load
 Docker | https://www.docker.com/ | server/feed*
