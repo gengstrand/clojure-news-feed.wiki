@@ -63,8 +63,8 @@ Node.js | https://nodejs.org/en/ | server/feed4
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Python | https://www.python.org/ | server/feed5 and server/aws
 Redis | https://redis.io/ | server/feed*
-Ring | https://github.com/ring|clojure | server/feed
-Scala | https://www.scala/lang.org/ | server/feed2, client/perf2, and client/perf3
+Ring | https://github.com/ring | clojure | server/feed
+Scala | https://www.scala-lang.org/ | server/feed2, client/perf2, and client/perf3
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
 Spark | https://spark.apache.org/ | client/perf2
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
