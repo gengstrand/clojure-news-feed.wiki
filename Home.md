@@ -34,6 +34,10 @@ I stood up the DropWizard version of the service and ran the load test on Amazon
 
 http://glennengstrand.info/cloud/performance/aws/gce/az
 
+I developed the news feed service in python and compared that with the news feed service written in node.js
+
+http://glennengstrand.info/software/performance/nodejs/python
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
