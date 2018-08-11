@@ -34,9 +34,13 @@ I stood up the DropWizard version of the service and ran the load test on Amazon
 
 http://glennengstrand.info/cloud/performance/aws/gce/az
 
-I developed the news feed service in python and compared that with the news feed service written in node.js
+I developed the news feed service in python and compared that with the news feed service written in Node.js
 
 http://glennengstrand.info/software/performance/nodejs/python
+
+I developed the news feed service using Hyperledger Composer and compared that with the news feed service written in Node.js
+
+https://www.infoq.com/articles/evaluating-hyperledger-composer
 
 There are a lot of different open source projects being used here.
 
