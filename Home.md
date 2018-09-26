@@ -50,6 +50,7 @@ Akka | http://akka.io/ | used in both client/perf3 and client/perf4
 Cascalog | http://cascalog.org/ | client/perf
 Cassandra | http://cassandra.apache.org/ | server/feed* and kong
 Clojure | https://clojure.org/ | server/feed and client/load
+ctree | https://www.rdocumentation.org/packages/partykit/versions/1.2-2/topics/ctree | client/ml
 Docker | https://www.docker.com/ | server/feed*
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
@@ -72,10 +73,14 @@ Node.js | https://nodejs.org/en/ | server/feed4 and server/feed7
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Python | https://www.python.org/ | server/feed5 and server/aws
 Redis | https://redis.io/ | server/feed*
-Ring | https://github.com/ring | clojure | server/feed
+Ring | https://github.com/ring | server/feed
+R Programming Language | https://www.r-project.org/ | client/ml
 Scala | https://www.scala-lang.org/ | server/feed2, client/perf2, and client/perf3
 Scalatra | http://scalatra.org/ | server/feed6
+scikit-learn | http://scikit-learn.org/stable/ | client/ml
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
 Spark | https://spark.apache.org/ | client/perf2
+Spark ML | https://spark.apache.org/docs/latest/ml-guide.html | client/ml
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
+Tidyverse | https://www.tidyverse.org/ | client/ml
 Vert.x | http://vertx.io/ | client/perf4
