@@ -42,6 +42,10 @@ I developed the news feed service using Hyperledger Composer and compared that w
 
 https://www.infoq.com/articles/evaluating-hyperledger-composer
 
+I Kubernetesized the first six implementations of the news feed service and load tested them on the managed Kubernetes offerings of both Amazon and Google.
+
+http://glennengstrand.info/software/performance/eks/gke
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
