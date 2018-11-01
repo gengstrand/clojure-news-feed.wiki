@@ -46,6 +46,10 @@ I Kubernetesized the first six implementations of the news feed service and load
 
 http://glennengstrand.info/software/performance/eks/gke
 
+I blogged about how I used machine learning to identify an environmental issue and to improve performance.
+
+http://glennengstrand.info/software/architecture/msa/ml
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
