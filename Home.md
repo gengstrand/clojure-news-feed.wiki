@@ -50,6 +50,10 @@ I blogged about how I used machine learning to identify an environmental issue a
 
 http://glennengstrand.info/software/architecture/msa/ml
 
+I also compared various open source projects that offer machine learning.
+
+http://glennengstrand.info/software/architecture/ml/oss
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
