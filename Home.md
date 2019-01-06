@@ -93,6 +93,7 @@ scikit-learn | http://scikit-learn.org/stable/ | client/ml
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
 Spark | https://spark.apache.org/ | client/perf2
 Spark ML | https://spark.apache.org/docs/latest/ml-guide.html | client/ml
+Spring Boot | https://spring.io/projects/spring-boot | server/feed8
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
 Tidyverse | https://www.tidyverse.org/ | client/ml
 Vert.x | http://vertx.io/ | client/perf4
