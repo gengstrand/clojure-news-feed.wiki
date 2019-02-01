@@ -76,6 +76,7 @@ Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
 JDBI | http://jdbi.org/ | server/feed3
 Jersey | https://jersey.java.net/ | server/feed3
 Jetty | http://www.eclipse.org/jetty/ | server/feed and server/feed3
+Jupyter | https://jupyter.org/ | client/ml
 Kafka | https://kafka.apache.org/ | server/feed*, client/perf, client/perf2, and client/perf3
 Kong | https://getkong.org/ | client/perf4
 Kubernetes | https://kubernetes.io | server/k8s
@@ -96,5 +97,6 @@ Spark | https://spark.apache.org/ | client/perf2
 Spark ML | https://spark.apache.org/docs/latest/ml-guide.html | client/ml
 Spring Boot | https://spring.io/projects/spring-boot | server/feed8
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
+TensorFlow | https://www.tensorflow.org/ | client/ml
 Tidyverse | https://www.tidyverse.org/ | client/ml
 Vert.x | http://vertx.io/ | client/perf4
