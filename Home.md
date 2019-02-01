@@ -68,6 +68,7 @@ DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Flask | http://flask.pocoo.org/ | server/feed5
+Go | https://golang.org/ | server/proxy
 Guice | https://github.com/google/guice | server/feed3
 Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
 Hyperledger | https://www.hyperledger.org/projects/composer | server/feed7
