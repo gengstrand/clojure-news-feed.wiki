@@ -54,6 +54,10 @@ I also compared various open source projects that offer machine learning.
 
 http://glennengstrand.info/software/architecture/ml/oss
 
+I built a Spring Boot version and compared that to the Dropwizard version.
+
+http://glennengstrand.info/software/performance/springboot/dropwizard
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
