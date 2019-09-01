@@ -58,6 +58,10 @@ I built a Spring Boot version and compared that to the Dropwizard version.
 
 http://glennengstrand.info/software/performance/springboot/dropwizard
 
+How about an implementation in Go?
+
+http://glennengstrand.info/software/architecture/microservice/golang
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
