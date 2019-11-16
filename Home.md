@@ -77,6 +77,7 @@ Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Flask | http://flask.pocoo.org/ | server/feed5
 Go | https://golang.org/ | server/proxy
+GraphQL | https://graphql.org/ | server/feed10
 Guice | https://github.com/google/guice | server/feed3
 Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
 Hyperledger | https://www.hyperledger.org/projects/composer | server/feed7
@@ -107,4 +108,5 @@ Spring Boot | https://spring.io/projects/spring-boot | server/feed8
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
 TensorFlow | https://www.tensorflow.org/ | client/ml
 Tidyverse | https://www.tidyverse.org/ | client/ml
+TypeScript | https://www.typescriptlang.org/ | server/feed10
 Vert.x | http://vertx.io/ | client/perf4
