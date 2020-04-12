@@ -62,6 +62,10 @@ How about an implementation in Go?
 
 http://glennengstrand.info/software/architecture/microservice/golang
 
+Exploring an alternative to REST API design, here is an implementation in GraphQL.
+
+https://glennengstrand.info/software/architecture/microservice/graphql
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
