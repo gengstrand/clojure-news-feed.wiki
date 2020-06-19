@@ -97,6 +97,7 @@ Memcached | https://memcached.org/ | server/feed*
 Mondrian | http://community.pentaho.com/projects/mondrian/ | client/etl
 MySql | https://www.mysql.com/ | server/feed*
 Node.js | https://nodejs.org/en/ | server/feed4 and server/feed7
+Play | https://www.playframework.com/ | server/feed12
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Python | https://www.python.org/ | server/feed5 and server/aws
 Redis | https://redis.io/ | server/feed*
