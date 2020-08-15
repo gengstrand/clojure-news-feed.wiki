@@ -66,6 +66,10 @@ Exploring an alternative to REST API design, here is an implementation in GraphQ
 
 https://glennengstrand.info/software/architecture/microservice/graphql
 
+I explored the issues with writing reactive microservices for the JVM in my evaluation of Vert.x and Play.
+
+https://glennengstrand.info/software/architecture/microservice/vertx/play
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
