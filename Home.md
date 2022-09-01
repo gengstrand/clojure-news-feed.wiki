@@ -115,7 +115,7 @@ Python | https://www.python.org/ | server/feed5 and server/aws
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring | server/feed
 R Programming Language | https://www.r-project.org/ | client/ml
-Scala | https://www.scala-lang.org/ | server/feed2, client/perf2, and client/perf3
+Scala | https://www.scala-lang.org/ | server/feed[2,6,11,12] and client/perf[2,3]
 Scalatra | http://scalatra.org/ | server/feed6
 scikit-learn | http://scikit-learn.org/stable/ | client/ml
 Solr | http://lucene.apache.org/solr/ | server/feed and server/feed2
