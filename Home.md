@@ -74,6 +74,10 @@ I revisited Clojure on Vert.x via Donkey
 
 https://glennengstrand.info/software/architecture/microservice/clojure/vertx
 
+I covered front end development with React vs Ionic vs Flutter
+
+https://glennengstrand.info/software/architecture/ionic/react/flutter
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
@@ -90,12 +94,14 @@ Druid | https://druid.apache.org/ | server
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Flask | http://flask.pocoo.org/ | server/feed5
+Flutter | https://flutter.dev/ | client/flutter
 Go | https://golang.org/ | server/proxy and server/feed9
 GraphQL | https://graphql.org/ | server/feed10
 Guice | https://github.com/google/guice | server/feed3
 Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
 Helm | https://helm.sh/ | server/helm
 Hyperledger | https://www.hyperledger.org/projects/composer | server/feed7
+Ionic | https://ionicframework.com/ | client/mobile/feed
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
 JDBI | http://jdbi.org/ | server/feed3
 Jersey | https://jersey.java.net/ | server/feed3
@@ -112,6 +118,7 @@ Play | https://www.playframework.com/ | server/feed12
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
 Prometheus | https://prometheus.io/ | server/prometheus
 Python | https://www.python.org/ | server/feed5 and server/aws
+React | https://reactjs.org/ | client/react
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring | server/feed
 R Programming Language | https://www.r-project.org/ | client/ml
@@ -126,5 +133,5 @@ Swagger | http://swagger.io/ | server/feed3 and server/feed4
 TensorFlow | https://www.tensorflow.org/ | client/ml
 Terraform | https://www.terraform.io/ | server/tf
 Tidyverse | https://www.tidyverse.org/ | client/ml
-TypeScript | https://www.typescriptlang.org/ | server/feed10
+TypeScript | https://www.typescriptlang.org/ | server/feed10, client/mobile/feed, client/react
 Vert.x | http://vertx.io/ | client/perf4 and server/feed11
