@@ -70,6 +70,10 @@ I explored the issues with writing reactive microservices for the JVM in my eval
 
 https://glennengstrand.info/software/architecture/microservice/vertx/play
 
+I revisited Clojure on Vert.x via Donkey
+
+https://glennengstrand.info/software/architecture/microservice/clojure/vertx
+
 There are a lot of different open source projects being used here.
 
 project | URI | where used
@@ -80,6 +84,7 @@ Cassandra | http://cassandra.apache.org/ | server/feed* and kong
 Clojure | https://clojure.org/ | server/feed and client/load
 ctree | https://www.rdocumentation.org/packages/partykit/versions/1.2-2/topics/ctree | client/ml
 Docker | https://www.docker.com/ | server/feed*
+Donkey | https://github.com/AppsFlyer/donkey | server/feed13
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
@@ -88,6 +93,7 @@ Go | https://golang.org/ | server/proxy and server/feed9
 GraphQL | https://graphql.org/ | server/feed10
 Guice | https://github.com/google/guice | server/feed3
 Hadoop | http://hadoop.apache.org/ | client/NewsFeedPerformance
+Helm | https://helm.sh/ | server/helm
 Hyperledger | https://www.hyperledger.org/projects/composer | server/feed7
 Jackson | http://wiki.fasterxml.com/JacksonHome | server/feed3
 JDBI | http://jdbi.org/ | server/feed3
@@ -116,6 +122,7 @@ Spark ML | https://spark.apache.org/docs/latest/ml-guide.html | client/ml
 Spring Boot | https://spring.io/projects/spring-boot | server/feed8
 Swagger | http://swagger.io/ | server/feed3 and server/feed4
 TensorFlow | https://www.tensorflow.org/ | client/ml
+Terraform | https://www.terraform.io/ | server/tf
 Tidyverse | https://www.tidyverse.org/ | client/ml
 TypeScript | https://www.typescriptlang.org/ | server/feed10
 Vert.x | http://vertx.io/ | client/perf4 and server/feed11
