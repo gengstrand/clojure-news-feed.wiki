@@ -86,6 +86,7 @@ ctree | https://www.rdocumentation.org/packages/partykit/versions/1.2-2/topics/c
 Docker | https://www.docker.com/ | server/feed*
 Donkey | https://github.com/AppsFlyer/donkey | server/feed13
 DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
+Druid | https://druid.apache.org/ | server
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
 Flask | http://flask.pocoo.org/ | server/feed5
@@ -109,6 +110,7 @@ MySql | https://www.mysql.com/ | server/feed*
 Node.js | https://nodejs.org/en/ | server/feed4 and server/feed7
 Play | https://www.playframework.com/ | server/feed12
 PostGreSql | https://www.postgresql.org/ | server/feed and server/feed2
+Prometheus | https://prometheus.io/ | server/prometheus
 Python | https://www.python.org/ | server/feed5 and server/aws
 Redis | https://redis.io/ | server/feed*
 Ring | https://github.com/ring | server/feed
