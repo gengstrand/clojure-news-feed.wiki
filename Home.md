@@ -89,7 +89,7 @@ Clojure | https://clojure.org/ | server/feed and client/load
 ctree | https://www.rdocumentation.org/packages/partykit/versions/1.2-2/topics/ctree | client/ml
 Docker | https://www.docker.com/ | server/feed*
 Donkey | https://github.com/AppsFlyer/donkey | server/feed13
-DropWizard | http://www.dropwizard.io/1.0.5/docs/ | server/feed3
+DropWizard | https://www.dropwizard.io/en/latest/ | server/feed3
 Druid | https://druid.apache.org/ | server
 Elastic Search | https://www.elastic.co/ | server/feed* and client/perf*
 Finatra | http://twitter.github.io/finatra/ | server/feed2
