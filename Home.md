@@ -2,65 +2,65 @@ Welcome to the news feed micro-services wiki!
 
 This is an educational project where I explore how effective various modern open source technologies (components and programming languages) are in making scalable, heterogeneous data-source micro-services.
 
-I blogged about the Clojure implementation.
+I blogged about the first Clojure implementation circa 2014.
 
-http://glennengstrand.info/software/architecture/oss/clojure
+https://glennengstrand.info/software/architecture/oss/clojure
 
-I covered the Scala implementation and how it was different from the Clojure version in terms of code.
+I covered the first Scala implementation and how it was different from the Clojure version in terms of code.
 
-http://glennengstrand.info/software/architecture/oss/scala
+https://glennengstrand.info/software/architecture/oss/scala
 
 I blogged about the performance differences.
 
-http://glennengstrand.info/software/performance/scala/clojure
+https://glennengstrand.info/software/performance/scala/clojure
 
-I blogged about how this micro-service performs when running with MySql, with PostGreSql, and with Docker.
+I blogged about how this micro-service performs when running with MySql, with PostGreSql, and with Docker (predates K8s).
 
-http://glennengstrand.info/software/performance/mysql/postgres/docker
+https://glennengstrand.info/software/performance/mysql/postgres/docker
 
-I returned back to Java and blogged about how the DropWizard version compared to the Clojure version of the news feed.
+I returned back to Java and blogged about how the DropWizard version (circa 2016) compared to the Clojure version of the news feed.
 
-http://glennengstrand.info/software/performance/clojure/dropwizard
+https://glennengstrand.info/software/performance/clojure/dropwizard
 
 For something completely different, I blogged about a news feed micro-service implementation in Node.js and how it compared with the DropWizard version.
 
-http://glennengstrand.info/software/performance/nodejs/dropwizard
+https://glennengstrand.info/software/performance/nodejs/dropwizard
 
 I documented my research into how this micro-service performed when integrated with ElasticSearch and with Solr for keyword based search.
 
-http://glennengstrand.info/software/performance/elasticsearch/solr
+https://glennengstrand.info/software/performance/elasticsearch/solr
 
 I stood up the DropWizard version of the service and ran the load test on Amazon Web Services, Google Compute Engine, and Windows Azure and blogged about what I learned.
 
-http://glennengstrand.info/cloud/performance/aws/gce/az
+https://glennengstrand.info/cloud/performance/aws/gce/az
 
 I developed the news feed service in python and compared that with the news feed service written in Node.js
 
-http://glennengstrand.info/software/performance/nodejs/python
+https://glennengstrand.info/software/performance/nodejs/python
 
-I developed the news feed service using Hyperledger Composer and compared that with the news feed service written in Node.js
+I developed the news feed service using Hyperledger Composer (circa 2018) and compared that with the news feed service written in Node.js
 
 https://www.infoq.com/articles/evaluating-hyperledger-composer
 
 I Kubernetesized the first six implementations of the news feed service and load tested them on the managed Kubernetes offerings of both Amazon and Google.
 
-http://glennengstrand.info/software/performance/eks/gke
+https://glennengstrand.info/software/performance/eks/gke
 
 I blogged about how I used machine learning to identify an environmental issue and to improve performance.
 
-http://glennengstrand.info/software/architecture/msa/ml
+https://glennengstrand.info/software/architecture/msa/ml
 
 I also compared various open source projects that offer machine learning.
 
-http://glennengstrand.info/software/architecture/ml/oss
+https://glennengstrand.info/software/architecture/ml/oss
 
 I built a Spring Boot version and compared that to the Dropwizard version.
 
-http://glennengstrand.info/software/performance/springboot/dropwizard
+https://glennengstrand.info/software/performance/springboot/dropwizard
 
-How about an implementation in Go?
+How about an implementation in Go circa 2019?
 
-http://glennengstrand.info/software/architecture/microservice/golang
+https://glennengstrand.info/software/architecture/microservice/golang
 
 Exploring an alternative to REST API design, here is an implementation in GraphQL.
 
@@ -70,7 +70,7 @@ I explored the issues with writing reactive microservices for the JVM in my eval
 
 https://glennengstrand.info/software/architecture/microservice/vertx/play
 
-I revisited Clojure on Vert.x via Donkey
+I revisited Clojure on Vert.x via Donkey circa 2021.
 
 https://glennengstrand.info/software/architecture/microservice/clojure/vertx
 
